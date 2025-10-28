@@ -1,0 +1,141 @@
+/* Root Section */
+.faq-section {
+  width: 100%;
+  background-color: #fafafa;
+  padding: 4rem 2rem;
+  font-family: "Poppins", sans-serif;
+  color: #1b3c66;
+}
+
+/* Content Wrapper */
+.faq-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left; /* left alignment */
+}
+
+/* Heading */
+.faq-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d376b;
+  margin-bottom: 2.5rem;
+  text-align: left;
+}
+
+/* FAQ Container */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* FAQ Item */
+.faq-item {
+  border-bottom: 1px solid #dcdcdc;
+  padding: 1rem 0;
+}
+
+/* Question Button */
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+  text-align: left;
+}
+
+.faq-question.active {
+  color: #0d376b;
+  font-weight: 600;
+}
+
+/* Icons */
+.faq-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #999;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.faq-question.active .faq-icon {
+  background-color: #0d376b;
+  color: white;
+  border-color: #0d376b;
+}
+
+/* Answer Section */
+.faq-answer {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+  animation: fadeIn 0.3s ease;
+  max-width: 90%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .faq-wrapper {
+    max-width: 90%;
+  }
+
+  .faq-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .faq-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .faq-title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .faq-question {
+    font-size: 1rem;
+  }
+
+  .faq-answer {
+    font-size: 0.9rem;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .faq-icon {
+    width: 26px;
+    height: 26px;
+  }
+}

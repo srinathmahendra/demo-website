@@ -1,0 +1,126 @@
+.exam-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px 100px;
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+
+/* Left Section */
+.exam-left {
+  flex: 1;
+  min-width: 250px;
+  padding-right: 40px;
+  border-right: 1px solid #ddd;
+
+  /* ✅ Align text slightly upwards to match icon level */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform: translateY(-10px);
+}
+
+.exam-left h2 {
+  color: #0b3b6a;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.exam-left p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* Right Section */
+.exam-right {
+  flex: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding-left: 40px;
+}
+
+.exam-card {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  margin: 10px 20px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.exam-icon {
+  color: #0b3b6a;
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+}
+
+.exam-text h3 {
+  font-size: 18px;
+  color: #0b3b6a;
+  margin: 0;
+}
+
+.exam-title {
+  color: #444;
+  font-size: 15px;
+  margin: 3px 0;
+}
+
+.exam-detail {
+  font-size: 14px;
+  color: #555;
+}
+
+/* -------- Responsive -------- */
+
+@media (max-width: 1024px) {
+  .exam-section {
+    padding: 40px 40px;
+  }
+
+  .exam-right {
+    justify-content: center;
+  }
+
+  .exam-left {
+    transform: translateY(-5px); /* smaller shift for tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .exam-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .exam-left {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding-right: 0;
+    margin-bottom: 30px;
+    transform: none; /* no upward shift in mobile view */
+  }
+
+  .exam-right {
+    padding-left: 0;
+    justify-content: center;
+  }
+
+  .exam-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .exam-icon {
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,110 @@
+.subscribe-section {
+  width: 100%;
+  background-color: #fff;
+  padding: 5rem 0;
+}
+
+.subscribe-container {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.subscribe-left {
+  flex: 1;
+  min-width: 320px;
+}
+
+.subscribe-left h2 {
+  color: #0b2c55;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.subscribe-left p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.subscribe-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.subscribe-form input {
+  flex: 1;
+  min-width: 260px;
+  padding: 0.9rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.subscribe-form input:focus {
+  border-color: #0b2c55;
+  box-shadow: 0 0 4px rgba(11, 44, 85, 0.3);
+}
+
+.subscribe-form button {
+  background-color: #0b2c55;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.subscribe-form button:hover {
+  background-color: #113a6d;
+}
+
+.subscribe-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-right img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .subscribe-container {
+    flex-direction: column-reverse;
+    text-align: left;
+  }
+
+  .subscribe-left h2 {
+    font-size: 1.8rem;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .subscribe-form button {
+    width: 100%;
+  }
+
+  .subscribe-right img {
+    max-width: 300px;
+  }
+}

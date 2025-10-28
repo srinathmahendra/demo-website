@@ -1,0 +1,86 @@
+.card-carousel-section {
+  width: 100%;
+  padding: 3rem 0;
+  background: #fff;
+  overflow: hidden;
+}
+
+.carousel-container {
+  width: 90%;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.7s ease-in-out;
+}
+
+.carousel-card {
+  flex: 0 0 28.6%;
+  margin-right: 2%;
+  background-color: #12467b;
+  border-radius: 20px;
+  color: #fff;
+  padding: 2rem;
+  height: 200px;
+  box-sizing: border-box;
+  background-image: radial-gradient(
+    circle at top right,
+    rgba(255, 255, 255, 0.15),
+    transparent 40%
+  );
+}
+
+.carousel-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.carousel-card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.know-more {
+  background: none;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.know-more span {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.know-more:hover span {
+  transform: translateX(5px);
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 1024px) {
+  .carousel-card {
+    flex: 0 0 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-card {
+    flex: 0 0 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-card {
+    flex: 0 0 90%;
+    height: auto;
+  }
+}
